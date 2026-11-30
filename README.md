@@ -14,4 +14,4 @@ J2JBudget ("we", "our", or "us") respects your privacy and is committed to prote
 - You can disconnect your Google account or delete your backup data at any time through your Google Account permissions or within the app settings.
 
 ## 3. Contact Us
-If you have any questions about this Privacy Policy, please contact us at: [ایمیل خودت را اینجا بگذار]
+If you have any questions about this Privacy Policy, please contact us at: j2jmahdi@gmail.com
