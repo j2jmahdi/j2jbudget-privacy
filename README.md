@@ -1,17 +1,31 @@
-# j2jbudget-privacy
-# Privacy Policy for J2JBudget
+# J2JBudget - Personal Finance & Budget Manager
 
-**Last updated:** November 2026
+**J2JBudget** is a personal budget, expense tracking, and loan/debt management application designed for Android and Desktop platforms. 
+
+## Purpose of the Application
+J2JBudget helps users organize their daily income, expenses, multi-currency conversions, and personal debts locally on their devices, with an optional secure cloud backup feature using their personal Google Drive.
+
+---
+
+## Privacy Policy for J2JBudget
+
+**Last updated:** November 30, 2026
 
 J2JBudget ("we", "our", or "us") respects your privacy and is committed to protecting your personal financial data.
 
-## 1. Data Storage & Google Drive Backup
-- All your budget records, transactions, and settings are stored locally on your device.
-- When you choose to use the **Google Drive Backup** feature, the app requests access solely to the hidden `drive.appdata` folder in your personal Google Drive.
-- We do not have access to your other Google Drive files, nor do we store, read, or transmit your financial data to any external servers.
+### 1. Google Drive API & Data Usage
+- **Scope Used:** `https://www.googleapis.com/auth/drive.appdata`
+- **How We Use Your Data:** When you voluntarily connect your Google Account to back up or restore your budget data, J2JBudget creates and reads a backup file exclusively inside the hidden `appDataFolder` of your own Google Drive.
+- **Limited Use Disclosure:** J2JBudget's use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. We do not access, read, modify, or delete any other files in your Google Drive, and your financial data is never sent to any third-party servers.
 
-## 2. Data Deletion
-- You can disconnect your Google account or delete your backup data at any time through your Google Account permissions or within the app settings.
+### 2. Data Storage & Deletion
+- Your financial records remain stored locally on your device and in your private Google Drive app folder.
+- You can revoke J2JBudget's access to your Google Drive at any time via your Google Account security settings or disconnect inside the app.
 
-## 3. Contact Us
-If you have any questions about this Privacy Policy, please contact us at: j2jmahdi@gmail.com
+---
+
+## Terms of Service
+By using J2JBudget, you agree to use the application for personal financial management. The app is provided "as is" without warranties, and you remain the sole owner of your financial data and Google Drive backups.
+
+## Contact Us
+For support or privacy inquiries, contact: `j2jsaman@gmail.com`
