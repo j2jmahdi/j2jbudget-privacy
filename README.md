@@ -1,3 +1,4 @@
+<meta name="google-site-verification" ... />
 # J2JBudget - Personal Finance & Budget Manager
 
 **J2JBudget** is a personal budget, expense tracking, and loan/debt management application designed for Android and Desktop platforms. 
